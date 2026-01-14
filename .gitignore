@@ -1,0 +1,9 @@
+# Visyal Studio 
+.VS/ 
+bin/
+obj/
+# Uesr-Specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
